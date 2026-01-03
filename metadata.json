@@ -1,0 +1,5 @@
+{
+  "name": "Clothing Sentiment AI",
+  "description": "A comprehensive Clothing Review Sentiment Analysis System featuring a data-aware chatbot, sentiment distribution dashboards, and real-time CSV data exploration.",
+  "requestFramePermissions": []
+}

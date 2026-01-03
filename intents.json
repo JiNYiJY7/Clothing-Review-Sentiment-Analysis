@@ -1,0 +1,272 @@
+{
+  "intents": [
+    {
+      "tag": "Greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "is anyone there?", "start", "yo"],
+      "responses": [
+        "Hi! I'm your Clothing Sentiment Assistant. You can ask me for sentiment share (positive/neutral/negative), list reviews, or search by keyword.",
+        "Hello! Upload a CSV to start, then ask things like: 'sentiment share', 'show negative reviews', or 'find reviews about size'."
+      ]
+    },
+    {
+      "tag": "ProjectOverview",
+      "patterns": ["what is this project", "tell me about this system", "what can this do", "purpose", "what is this app"],
+      "responses": [
+        "This is a Clothing Review Sentiment Analysis System. It analyzes review ratings and helps you explore positive/neutral/negative feedback, counts, and keyword-based review search."
+      ]
+    },
+
+    {
+      "tag": "GuideSystem",
+      "patterns": [
+        "can u guide me how use system",
+        "can you guide me how use system",
+        "can you guide me how to use the system",
+        "can u guide me how to use the system",
+        "guide me how to use the system",
+        "guide me how use the system",
+        "guide me",
+        "how do i use this system",
+        "how can i use this system",
+        "show me how to use the system",
+        "walk me through the system",
+        "step by step guide"
+      ],
+      "responses": [
+        "Sure! Here’s a step-by-step guide:\n1) Upload Dataset: open 'Upload Dataset' → choose your CSV → wait until upload success.\n2) Dashboard: view sentiment charts and key statistics.\n3) Review Explorer: browse reviews and filter by sentiment.\n4) Ask me: try 'sentiment share', 'show negative reviews', 'top 5 positive reviews', or 'find reviews about size'.\nTip: Your CSV should include 'Rating' (1-5) and 'Review Text'."
+      ]
+    },
+
+    {
+      "tag": "HowToUse",
+      "patterns": [
+        "how to use",
+        "help me",
+        "instructions",
+        "get started",
+        "tutorial",
+        "how does this work",
+
+        "how to use this system",
+        "how to use the system",
+        "how to use this app",
+        "how do i use this app",
+        "how do i use this system",
+        "guide me how to use",
+        "can you guide me",
+        "can u guide me"
+      ],
+      "responses": [
+        "1) Upload your CSV in 'Upload Dataset'. 2) Go to Dashboard for charts. 3) Use me to ask: 'sentiment share', 'show negative reviews', 'top 5 positive reviews', or 'find reviews about quality'."
+      ]
+    },
+
+    {
+      "tag": "UploadCSV",
+      "patterns": ["how to upload", "where is upload", "upload file", "upload csv", "csv help", "where to upload dataset"],
+      "responses": [
+        "Go to the 'Upload Dataset' page from the sidebar, choose your CSV, and the system will process it automatically."
+      ]
+    },
+    {
+      "tag": "Dashboard",
+      "patterns": ["show dashboard", "go to dashboard", "stats page", "visualizations", "open dashboard"],
+      "responses": [
+        "You can view charts and key statistics on the Dashboard page."
+      ]
+    },
+    {
+      "tag": "ReviewExplorer",
+      "patterns": ["review explorer", "view reviews", "open review explorer", "browse reviews", "show review list"],
+      "responses": [
+        "Open 'Review Explorer' to browse and filter reviews. You can also ask me: 'show negative reviews' or 'find reviews about delivery'."
+      ]
+    },
+    {
+      "tag": "DatasetInfo",
+      "patterns": ["dataset columns", "what columns are needed", "csv format", "fields", "required columns"],
+      "responses": [
+        "Expected columns commonly include: 'Review Text' and 'Rating' (1-5). Other helpful columns: 'Title', 'Department Name'. Check 'Dataset Info' page for details."
+      ]
+    },
+    {
+      "tag": "LabelDefinitions",
+      "patterns": ["how are labels defined", "rating scale", "label rules", "how do you label", "sentiment label rule"],
+      "responses": [
+        "Label rules: Rating 1-2 = Negative, Rating 3 = Neutral, Rating 4-5 = Positive."
+      ]
+    },
+
+    {
+      "tag": "ExplainSentiment",
+      "patterns": [
+        "what is positive sentiment",
+        "what does positive sentiment mean",
+        "what positive sentiment",
+        "positive sentiment meaning",
+        "what is negative sentiment",
+        "negative sentiment meaning",
+        "what is neutral sentiment",
+        "neutral sentiment meaning",
+        "what is sentiment"
+      ],
+      "responses": [
+        "Sentiment meaning:\n- Positive: satisfied / happy feedback (usually rating 4-5)\n- Neutral: mixed / okay (usually rating 3)\n- Negative: unhappy / complaints (usually rating 1-2)\nIf you want, ask: 'show positive reviews', 'top 5 negative reviews', or 'find reviews about size'."
+      ]
+    },
+
+    {
+      "tag": "SentimentDistribution",
+      "patterns": [
+        "can u show me sentiment percentage?",
+        "sentiment distribution",
+        "sentiment breakdown",
+        "sentiment percentages",
+        "sentiment percentage",
+        "sentiment stats",
+        "sentiment share",
+        "show sentiment share",
+        "can you show sentiment share",
+        "share of sentiment",
+        "positive neutral negative percentage",
+        "give me sentiment split",
+        "what is the sentiment share"
+      ],
+      "responses": [
+        "Sentiment Breakdown:\n- Positive: {pos_pct}%\n- Neutral: {neu_pct}%\n- Negative: {neg_pct}%\n(You can also ask: 'how many positive reviews' or 'top 5 negative reviews')"
+      ]
+    },
+
+    {
+      "tag": "Top5NegativeReviews",
+      "patterns": [
+        "show me top 5 negative review",
+        "show me top 5 negative reviews",
+        "top 5 negative reviews",
+        "give me top 5 negative reviews",
+        "show 5 negative reviews",
+        "list 5 negative reviews",
+        "negative reviews top 5"
+      ],
+      "responses": [
+        "Here are the top 5 negative reviews from the dataset:"
+      ]
+    },
+    {
+      "tag": "Top5PositiveReviews",
+      "patterns": [
+        "show me top 5 positive review",
+        "show me top 5 positive reviews",
+        "top 5 positive reviews",
+        "give me top 5 positive reviews",
+        "show 5 positive reviews",
+        "list 5 positive reviews",
+        "positive reviews top 5"
+      ],
+      "responses": [
+        "Here are the top 5 positive reviews from the dataset:"
+      ]
+    },
+
+    {
+      "tag": "ShowNegativeReviews",
+      "patterns": ["show negative reviews", "list bad reviews", "give me negative samples", "show me negative", "can you list some negative reviews", "filter negative", "negative reviews please"],
+      "responses": [
+        "Here are some negative reviews from the dataset:"
+      ]
+    },
+    {
+      "tag": "ShowPositiveReviews",
+      "patterns": ["show positive reviews", "good reviews", "happy customers", "list positive", "positive reviews please"],
+      "responses": [
+        "Here are some positive reviews from the dataset:"
+      ]
+    },
+    {
+      "tag": "ShowNeutralReviews",
+      "patterns": ["show neutral reviews", "average reviews", "middle ratings", "neutral reviews please"],
+      "responses": [
+        "Here are some neutral reviews from the dataset:"
+      ]
+    },
+
+    {
+      "tag": "CountNegativeReviews",
+      "patterns": ["how many negative reviews", "number of negative", "negative count", "count negative reviews"],
+      "responses": [
+        "Negative review count: {neg_count}"
+      ]
+    },
+    {
+      "tag": "CountPositiveReviews",
+      "patterns": ["how many positive reviews", "positive count", "number of good reviews", "count positive reviews"],
+      "responses": [
+        "Positive review count: {pos_count}"
+      ]
+    },
+    {
+      "tag": "CountNeutralReviews",
+      "patterns": ["how many neutral reviews", "neutral count", "number of neutral", "count neutral reviews"],
+      "responses": [
+        "Neutral review count: {neu_count}"
+      ]
+    },
+
+    {
+      "tag": "SearchByKeyword",
+      "patterns": [
+        "find reviews about",
+        "search keyword",
+        "search reviews",
+        "look for reviews",
+        "find reviews on",
+        "search delivery",
+        "search quality",
+        "find reviews about size",
+        "find reviews about fit",
+        "find reviews about material"
+      ],
+      "responses": [
+        "Searching the dataset for your keyword..."
+      ]
+    },
+
+    {
+      "tag": "Troubleshooting",
+      "patterns": ["it's not working", "error", "upload failed", "bug", "why not showing", "why not display", "not showing", "cant see result"],
+      "responses": [
+        "If results aren't showing: (1) confirm your CSV has 'Rating' and 'Review Text'. (2) try re-uploading. (3) refresh Dashboard and ask me again: 'sentiment share'."
+      ]
+    },
+    {
+      "tag": "PrivacyPolicy",
+      "patterns": ["privacy", "data safety", "is my file saved", "security", "is my data stored"],
+      "responses": [
+        "Your data is processed for analysis and used only to generate results in the app. If you need stricter privacy wording, we can adjust it for your assignment."
+      ]
+    },
+    {
+      "tag": "ContactSupport",
+      "patterns": ["contact", "support", "email", "help desk", "report issue"],
+      "responses": [
+        "For assistance, please visit the Contact Support page in the sidebar."
+      ]
+    },
+    {
+      "tag": "Conclusion",
+      "patterns": ["thank you", "thank u", "thanks", "bye", "that's all", "ok done"],
+      "responses": [
+        "You're welcome! Happy analyzing!",
+        "Glad I could help. Have a great day!"
+      ]
+    },
+
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I didn't catch that. Try asking: 'sentiment share', 'top 5 negative reviews', 'how many positive reviews', or 'find reviews about size'."
+      ]
+    }
+  ]
+}
